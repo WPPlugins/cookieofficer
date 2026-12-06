@@ -1,0 +1,8 @@
+/* CookieOfficer - przypomnienie w panelu WordPressa, gdy strona nie jest podlaczona. */
+.notice.co-notice{display:flex;align-items:center;gap:12px;padding:10px 38px 10px 12px}
+.co-notice .co-notice-logo{display:flex;flex:none}
+.co-notice p.co-notice-text{flex:1 1 220px;margin:0;padding:0;font-size:14px;font-weight:600;color:#0E1220}
+.co-notice a.co-notice-btn{flex:none;display:inline-block;background:#2540C8;color:#fff;border-radius:8px;padding:7px 14px;font-size:13px;font-weight:600;line-height:1.4;text-decoration:none;white-space:nowrap}
+.co-notice a.co-notice-btn:hover,.co-notice a.co-notice-btn:focus{background:#1D33A6;color:#fff}
+.co-notice a.co-notice-btn:focus-visible{outline:2px solid #2540C8;outline-offset:2px;box-shadow:none}
+@media (max-width:600px){.notice.co-notice{flex-wrap:wrap}.co-notice a.co-notice-btn{margin:0 0 4px 40px}}
